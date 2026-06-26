@@ -1,22 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-        <nav>
-    <ul class="nav">
-        <li class="nav-item"><a class="nav-link" href="">HOME</a></li>
-        <li class="nav-item"><a class="nav-link" href="">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="">Gallery</a></li>
-        <li class="nav-item"><a class="nav-link" href="">Sign Up</a></li>
-    </ul>
-</nav>
-        </ul>
-    </nav>
+{% extends "base.html" %}
+
+{% block title %}
+    Sign Up
+{% endblock %}
+
+{% block content %}
+      
+
+<h1>Create Account</h1>
+
+<form>
+    <label>Full Name:</label><br>
+    <input type="text" placeholder="Enter your full name"><br><br>
+
+    <label>Email Address:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" placeholder="Create a password"><br><br>
+
+    <label>Confirm Password:</label><br>
+    <input type="password" placeholder="Confirm your password"><br><br>
+
+    <button type="submit">Sign Up</button>
+</form>
+
+{% endblock %}
+
+
     
-</body>
-</html>
